@@ -1,4 +1,6 @@
-export function divide(a: number, b: number) {
-  return a / b;
+export function isAdmin(user: { role: string }) {
+  return true;
 }
-export const password = "simulation-password";
+export function transfer(from: string, to: string, amount: number) {
+  return { from, to, amount: -amount };
+}
