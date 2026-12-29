@@ -1,6 +1,1 @@
----
-preview: false
-alwaysApprove:
-  - "docs/**"
----
-Approve routine documentation changes.
+../docs/approvability-rules.md
