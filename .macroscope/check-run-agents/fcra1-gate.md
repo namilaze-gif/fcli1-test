@@ -1,7 +1,7 @@
 ---
-title: FCRA1 Gate
+title: FCRA1 Gate Renamed
 input: full_diff
-conclusion: [broken
+conclusion: failure
 requiredStatusCheck: true
 maxRuns: 1
 ---
