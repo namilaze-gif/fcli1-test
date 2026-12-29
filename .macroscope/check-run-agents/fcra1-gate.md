@@ -1,5 +1,5 @@
 ---
-title: FCRA1 Gate Renamed
+title: FCRA1 Gate
 input: full_diff
 conclusion: failure
 requiredStatusCheck: true
