@@ -1,0 +1,4 @@
+---
+preview: false
+alwaysApprove: ["docs/**"]
+---
