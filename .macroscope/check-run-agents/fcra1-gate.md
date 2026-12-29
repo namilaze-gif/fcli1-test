@@ -1,7 +1,7 @@
 ---
 title: FCRA1 Gate
 input: full_diff
-conclusion: neutral
+conclusion: [broken
 requiredStatusCheck: true
 maxRuns: 1
 ---
